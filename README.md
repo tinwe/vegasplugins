@@ -1,4 +1,4 @@
-# vegasplugins
+# Vegas Plugins
 Free Vegas Pro plugins for Vegas Pro
 
 **Infographic Studio 1.8 for VEGAS Pro / Windows x64**
