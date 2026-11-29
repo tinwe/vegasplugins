@@ -11,6 +11,9 @@ There are 70 style templates, 30 different chart types and full control of layou
 
 Data can be entered manually or imported from a CSV file.
 
+### Demo ###
+[![Demo of the 70 default style templates](https://img.youtube.com/vi/exdaHnPenOU/0.jpg)](https://www.youtube.com/watch?v=exdaHnPenOU)
+
 ### Installation notes: ###
 Close VEGAS and copy the complete ```Infografikstudio.ofx.bundle``` directory into
 
