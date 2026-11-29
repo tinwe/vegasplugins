@@ -1,13 +1,13 @@
 # Vegas Plugins
 Free plugins for Vegas Pro
 
-## Infographic Studio 1.8 for VEGAS Pro / Windows x64 ##
+## Infographic Studio 1.11 for VEGAS Pro / Windows x64 ##
 
-<img width="2203" height="1263" alt="demo-image1" src="https://github.com/tinwe/vegasplugins/blob/main/demo-image1.jpg?raw=true" />
+<img width="2203" height="1263" alt="demo-image1" src="https://raw.githubusercontent.com/tinwe/vegasplugins/refs/heads/main/demo-image1.jpg" />
 
 Create data driven charts and stats as overlays inside Vegas Pro. 
 
-There are 42 style templates, 22 different chart types and full control of layout, effects and animations as well as support for saving your own presets.
+There are 70 style templates, 30 different chart types and full control of layout, effects and animations as well as support for saving your own presets.
 
 Data can be entered manually or imported from a CSV file.
 
