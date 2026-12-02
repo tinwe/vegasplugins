@@ -1,6 +1,19 @@
 # Vegas Plugins
 Free plugins for Vegas Pro
 
+## Highlight marker plugin for VEGAS Pro / Windows x64 ##
+
+<img alt="demo-image2" src="https://raw.githubusercontent.com/tinwe/vegasplugins/refs/heads/main/demo-image2.jpg" />
+
+Create animations of highlighting parts of an image with a marker with camera movement, 3D tilting and soft focus effects.
+
+### Installation notes: ###
+Close VEGAS and run the installer ```Highlight-1.7-Setup.exe```
+
+Use the Highlighter plugin by either dropping it onto an image clip on your timeline and click "Edit markings..." to select which parts will be highlighted and click "Apply".
+
+You can also use the plugin as a Media Gneerator and select an image file from within the plugin settings.
+
 ## Infographic Studio 1.11 for VEGAS Pro / Windows x64 ##
 
 <img width="2203" height="1263" alt="demo-image1" src="https://raw.githubusercontent.com/tinwe/vegasplugins/refs/heads/main/demo-image1.jpg" />
