@@ -8,7 +8,7 @@ Free plugins for Vegas Pro
 Create animations of highlighting parts of an image with a marker with camera movement, 3D tilting and soft focus effects.
 
 ### Installation notes: ###
-Close VEGAS and run the installer ```Highlight-1.7-Setup.exe```
+Close VEGAS and run the installer ```Highlight-1.8-Setup.exe```
 
 Use the Highlighter plugin by either dropping it onto an image clip on your timeline and click "Edit markings..." to select which parts will be highlighted and click "Apply".
 
